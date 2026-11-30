@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUXE - Luxury Skincare Store</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fdf8f3;color:#222}
+header{background:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;box-shadow:0 2px 10px #00000010}
+.logo{font-size:24px;font-weight:900;letter-spacing:3px}
+.logo span{color:#c08a3e}
+nav a{margin:0 10px;text-decoration:none;color:#222;font-size:14px}
+.btn{background:#111;color:#fff;padding:12px 22px;border:none;border-radius:30px;cursor:pointer}
+.hero{text-align:center;padding:60px 20px;background:linear-gradient(135deg,#f9e8d2,#fff)}
+.hero h1{font-size:42px;line-height:1.1}
+.hero h1 i{color:#c08a3e}
+.hero p{margin:20px 0;color:#666;max-width:600px;margin-left:auto;margin-right:auto}
+.products{padding:40px 20px;max-width:1000px;margin:auto}
+.products h2{text-align:center;font-size:28px;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 5px 20px #00000010;text-align:center;padding-bottom:15px}
+.card img{width:100%;height:180px;object-fit:cover}
+.card h3{margin:12px 0 5px}
+.price{color:#c08a3e;font-weight:bold;font-size:18px}
+.card button{margin-top:10px;background:#111;color:#fff;border:none;padding:10px 18px;border-radius:20px}
+.banner{background:#111;color:#fff;text-align:center;padding:40px 20px;margin:30px 0}
+.banner h2{font-size:28px}
+footer{text-align:center;padding:30px;color:#888;font-size:13px}
+@media(max-width:600px){.hero h1{font-size:32px}nav{display:none}}
+</style>
+</head>
+<body>
+<header><div class="logo">LUXE<span>.</span></div><nav><a href="#">Home</a><a href="#">Shop</a><a href="#">About</a><a href="#">Contact</a></nav><button class="btn">Cart (0)</button></header>
+<section class="hero"><p>✨ NEW COLLECTION 2026</p><h1>Luxury Skincare<br><i>For Glowing Skin</i></h1><p>Premium serums, creams & cleansers made with natural ingredients. Your skin deserves the best.</p><br><button class="btn">Shop Now →</button> <button class="btn" style="background:#fff;color:#111;border:1px solid #ddd">View Collection</button></section>
+<section class="products"><h2>Best Sellers</h2><div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600"><h3>Vitamin C Serum</h3><p>Brightening & Glow</p><div class="price">$49.00</div><button>Add to Cart</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600"><h3>Hydrating Face Cream</h3><p>24h Moisture</p><div class="price">$39.00</div><button>Add to Cart</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600"><h3>Retinol Night Serum</h3><p>Anti-Aging</p><div class="price">$59.00</div><button>Add to Cart</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"><h3>Rose Face Cleanser</h3><p>Gentle Clean</p><div class="price">$29.00</div><button>Add to Cart</button></div>
+</div></section>
+<section class="banner"><h2>Free Delivery on Orders Over $50</h2><p style="margin:15px 0">Use Code: GLOW50</p><button class="btn" style="background:#c08a3e">Shop Sale</button></section>
+<footer><h3>LUXE.</h3><p>Luxury Skincare Store - Made with Love</p><p>WhatsApp: 0300-1234567 | Instagram: @luxe.skincare</p></footer>
+</body>
+  </html>
